@@ -1,13 +1,13 @@
-#2018-02-02
-##Vad har jag gjort idag
-*Installerat allt till min lånedator.
-*Fixat delarna till header.
+# 2018-02-02
+## Vad har jag gjort idag
+* Installerat allt till min lånedator.
+* Fixat delarna till header.
 
-##Vad har jag lärt mig/vad var svårt
+## Vad har jag lärt mig/vad var svårt
 Jag har lärt mig att jag har inte lika bra minne som jag trodde.
 Det som var svårt  var att komma ihåg alla små grejor till css.
 
-##Vad ska jag göra nästa gång
+## Vad ska jag göra nästa gång
 Fixa meny och asides till sidan.
 
 
