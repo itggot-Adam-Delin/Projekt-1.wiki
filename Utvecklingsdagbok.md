@@ -1,3 +1,14 @@
+# 2018-02-09
+## Vad har jag lärt mig idag
+Jag har lärt mig hur man lägger till en border
+Minska min css kod så den är lättare att läsa
+
+## Vad har jag lärt mig/vad var svårt
+Att försöka få min css kod lättförståelig
+
+## Vad ska jag göra nästa gång
+Menyn och animationen till menyn
+
 # 2018-02-02
 ## Vad har jag gjort idag
 * Installerat allt till min lånedator.
